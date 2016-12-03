@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/maelstrom/language.xsd" languagecode="de">
+    <category name="wcf.acp.page">
+        <item name="wcf.acp.page.styleID"><![CDATA[Spezieller Stil]]></item>
+        <item name="wcf.acp.page.styleID.description"><![CDATA[Beim Aufrufen dieser Seite wird der ausgewählte Stil aktiviert.]]></item>
+    </category>
+</language>

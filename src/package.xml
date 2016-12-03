@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package name="de.shatteredmotion.wcf.page.individualStyle" xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/maelstrom/package.xsd">
+    <packageinformation>
+        <packagename>WoltLab Suite Core: Individual Style for every page</packagename>
+        <packagename language="de">WoltLab Suite Core: Individueller Stil für jede Seite</packagename>
+        <packagedescription>Allows to specify a style for each page.</packagedescription>
+        <version>1.0.0 Alpha 1</version>
+        <date>2016-08-18</date>
+    </packageinformation>
+
+    <authorinformation>
+        <author>ShatteredMotion</author>
+    </authorinformation>
+
+    <requiredpackages>
+        <requiredpackage minversion="3.0.0 Alpha 1">com.woltlab.wcf</requiredpackage>
+    </requiredpackages>
+
+    <excludedpackages>
+        <excludedpackage version="3.1.0 Alpha 1">com.woltlab.wcf</excludedpackage>
+    </excludedpackages>
+
+    <instructions type="install">
+        <instruction type="file" />
+        <instruction type="language" />
+        <instruction type="sql" />
+        <instruction type="acpTemplate" />
+        <instruction type="eventListener" />
+        <instruction type="templateListener" />
+    </instructions>
+</package>

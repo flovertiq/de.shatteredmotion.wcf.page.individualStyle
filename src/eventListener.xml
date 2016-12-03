@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/maelstrom/eventListener.xsd">
+    <import>
+        <eventlistener name="acpPageAddIndividualStyle">
+            <environment>admin</environment>
+            <eventclassname>wcf\acp\form\PageAddForm</eventclassname>
+            <eventname>readParameters,readFormParameters,validate,saved,readData,assignVariables</eventname>
+            <listenerclassname>wcf\system\event\listener\IndividualStylePageAddListener</listenerclassname>
+            <inherit>1</inherit>
+        </eventlistener>
+        <eventlistener name="abstractPageIndividualStyle">
+            <environment>user</environment>
+            <eventclassname>wcf\page\AbstractPage</eventclassname>
+            <eventname>show</eventname>
+            <listenerclassname>wcf\system\event\listener\IndividualStyleAbstractPageListener</listenerclassname>
+            <inherit>1</inherit>
+        </eventlistener>
+    </import>
+</data>

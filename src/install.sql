@@ -1,0 +1,6 @@
+ALTER TABLE wcf1_page
+  ADD COLUMN styleID INT(10) DEFAULT NULL;
+
+ALTER TABLE wcf1_page
+  ADD FOREIGN KEY (styleID) REFERENCES wcf1_style (styleID)
+  ON DELETE SET NULL;
