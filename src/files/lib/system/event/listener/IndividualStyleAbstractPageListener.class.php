@@ -18,9 +18,12 @@ use wcf\system\WCF;
 /**
  * Changes the active style according to the setting of the active page.
  *
- * Notice that this event listener should be fired just before rendering the
- * page template so that error pages etc. fired in the page controller are not
- * affected by the page style.
+ * Notice that this event listener needs to be executed in `readParameters` as
+ * e.g. the WoltLab Suite Forum provides an own individual style setting for
+ * every board and we want that setting to take priority above our page-based
+ * one.
+ * Otherwise, we would need some reflection magic to check whether others
+ * already set an individual style and only set one when that is not the case.
  *
  * @author Florian Frantzen <shatteredmotion@icloud.com>
  */

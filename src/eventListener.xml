@@ -11,7 +11,7 @@
         <eventlistener name="abstractPageIndividualStyle">
             <environment>user</environment>
             <eventclassname>wcf\page\AbstractPage</eventclassname>
-            <eventname>show</eventname>
+            <eventname>readParameters</eventname>
             <listenerclassname>wcf\system\event\listener\IndividualStyleAbstractPageListener</listenerclassname>
             <inherit>1</inherit>
         </eventlistener>
